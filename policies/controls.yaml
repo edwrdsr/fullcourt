@@ -1,0 +1,9 @@
+controls:
+  - id: FC-001
+    title: Required pull request approval
+    github_rule_type: pull_request
+    minimum_approving_reviews: 1
+
+  - id: FC-002
+    title: Required CI status checks
+    github_rule_type: required_status_checks

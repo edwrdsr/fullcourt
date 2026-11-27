@@ -45,6 +45,7 @@ htmlcov/
 .cache
 nosetests.xml
 coverage.xml
+coverage.json
 *.cover
 *.py.cover
 *.lcov
@@ -59,8 +60,24 @@ cover/
 # Django stuff:
 *.log
 local_settings.py
-db.sqlite3
-db.sqlite3-journal
+
+# Local SQLite files
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite-journal
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite3
+*.sqlite3-journal
+*.sqlite3-wal
+*.sqlite3-shm
+
+# FullCourt local data and private evidence
+/data/
+/evidence/
 
 # Flask stuff:
 instance/
@@ -151,13 +168,28 @@ activemq-data/
 
 # Environments
 .env
+.env.*
+!.env.example
 .envrc
-.venv
+.envrc.*
+.venv/
+.venv-*/
+.venv.*/
 env/
 venv/
 ENV/
 env.bak/
 venv.bak/
+
+# Local credentials and private keys
+.netrc
+_netrc
+.secrets/
+secrets/
+credentials/
+credentials.json
+*.pem
+*.key
 
 # Conda environments
 conda-meta/

@@ -1,0 +1,2 @@
+-- Reserved for the SQLite schema for timestamped evidence and assessment history.
+-- Table definitions are deferred until the evidence and assessment records are defined.
